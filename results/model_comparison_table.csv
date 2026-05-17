@@ -1,0 +1,6 @@
+Configuration,Hidden Layers,LR,Activation,Batch Size,Train Acc,Test Acc,Test F1 (macro)
+Exp1 - Baseline,"(128, 64)",0.001,relu,32,0.4609,0.4479,0.3866
+Exp2 - Deeper,"(256, 128, 64)",0.001,relu,32,0.5078,0.5312,0.5091
+Exp3 - High LR,"(128, 64)",0.01,relu,32,0.3073,0.3125,0.2146
+Exp4 - Low LR,"(128, 64)",0.0001,relu,32,0.5339,0.4792,0.4501
+Exp5 - tanh batch=64,"(128, 64)",0.001,tanh,64,0.25,0.25,0.1
